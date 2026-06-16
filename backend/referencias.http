@@ -1,0 +1,60 @@
+###
+
+GET http://localhost:3000/usuarios
+
+###
+
+GET http://localhost:3000/reunioes
+
+###
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+    "email": "nhorstneto@gmail.com",
+    "nome": "Nilton",
+    "senha": "123"
+}
+
+###
+
+POST http://localhost:3000/reunioes
+Content-Type: application/json
+
+{
+    "titulo": "Reunião de teste",
+    "data_inicio": "2026-06-30 18:00:00",
+    "data_fim": "2026-06-30 21:00:00",
+    "organizador_id": 11
+}
+
+###
+
+PUT http://localhost:3000/usuarios/6
+Content-Type: application/json
+
+{
+    "email": "nareba",
+    "nome": "Nilton",
+    "senha": "123456"
+}
+
+###
+
+PUT http://localhost:3000/reunioes/7
+Content-Type: application/json
+
+{
+    "titulo": "Reunião de teste 25/06/2026",
+    "data_inicio": "2026-06-30 18:00:00",
+    "data_fim": "2026-06-30 21:00:00",
+    "organizador_id": 11
+}
+
+###
+
+DELETE http://localhost:3000/usuarios/10
+
+###
+
+DELETE http://localhost:3000/reunioes/7     
